@@ -1,0 +1,191 @@
+:root {
+  --p8: calc(8 * var(--px));
+  --p16: calc(16 * var(--px));
+  --p24: calc(24 * var(--px));
+  --p32: calc(32 * var(--px));
+  --p40: calc(40 * var(--px));
+  --p48: calc(48 * var(--px));
+  --p56: calc(56 * var(--px));
+  --p64: calc(64 * var(--px));
+  --p80: calc(80 * var(--px));
+}
+
+.title--inter {
+  font-family: var(--font-heading);   
+}
+
+.lead--tight {
+  margin-top: var(--p8);              /* подзаголовок ближе к заголовку*/
+}
+
+
+.tariffs {
+  padding-top: var(--p16);
+  padding-right: var(--gutter-narrow);
+  padding-bottom: 0;
+  padding-left: var(--gutter-narrow);
+}
+
+
+.tariffs__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(256 * var(--px))), 1fr));
+  gap: var(--p64);
+  margin-top: var(--p48);
+}
+
+/* Одна карточка */
+.tariff {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 3px;                   
+  background-image: url("../images/rect_vertical_blue.svg");  
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;    
+}
+
+
+.tariff:hover,
+.tariff:focus-within {
+  background-image: url("../images/rect_vertical_orange.svg");
+}
+
+
+.tariff__head {
+  padding-top: var(--p40);
+  padding-right: var(--p24);
+  padding-bottom: var(--p16);
+  padding-left: var(--p24);
+  border-bottom: 1px solid var(--text);
+}
+
+.tariff__name,
+.tariff__price {
+  font-size: var(--p24);
+  font-weight: 400;                                                                                                                                                                                                                  
+  line-height: 1.1;
+}
+
+/* от 8 человек*/
+.tariff__people {
+  margin-top: 4px;
+  color: var(--gray-text);
+  line-height: 1.1;
+}
+
+.tariff__price {
+  margin-top: var(--p8);
+}
+
+/* Список  */
+.tariff__list {
+  display: grid;
+  align-content: start;        
+  gap: var(--p16);
+  padding-top: var(--p32);
+  padding-right: var(--p16);  
+  padding-bottom: 0;
+  padding-left: var(--p24);
+  color: var(--gray-text);
+  line-height: 1.1;
+}
+
+/* Кнопки */
+.tariff__actions {
+  display: grid;
+  gap: var(--p8);
+  padding-top: var(--p40);
+  padding-right: var(--p32);
+  padding-bottom: var(--p40);
+  padding-left: var(--p32);
+}
+
+
+/*  12 карточек сектка*/
+.perks {
+  padding-top: var(--p80);
+  padding-right: var(--gutter);
+  padding-bottom: 0;
+  padding-left: var(--gutter);
+}
+
+
+.perks__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(300 * var(--px))), 1fr));
+  gap: var(--p24);
+  margin-top: var(--p56);
+}
+
+.perk {
+  min-height: calc(139 * var(--px));   /* высота как в макете если текста больше растянется */
+  padding-top: var(--p32);
+  padding-right: var(--p24);
+  padding-bottom: var(--p32);
+  padding-left: var(--p24);
+  border-radius: 24px;
+  background-color: rgba(0, 21, 176, 0.09);
+  font-size: var(--p24);
+  line-height: 1.1;
+  transition: background-color 0.2s, color 0.2s;   
+}
+
+
+.perk:hover {
+  background-color: var(--blue);
+  color: #FFFFFF;
+}
+
+
+/* Способы оплаты */
+.payment {
+  padding-top: var(--p80);
+  padding-right: var(--gutter-narrow);
+  padding-bottom: 0;
+  padding-left: var(--gutter-narrow);
+}
+
+
+.payment__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(320 * var(--px))), 1fr));
+  gap: var(--p24);
+  max-width: calc(900 * var(--px));
+  margin-top: var(--p56);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.pay {
+  padding: var(--p32);
+  border-radius: 16px;
+  background-color: var(--blue);
+  color: #FFFFFF;
+  line-height: 1.1;
+}
+
+.pay__title {
+  font-size: var(--p24);
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.pay:hover .pay__title {
+  color: var(--orange);
+}
+
+.pay__text {
+  margin-top: var(--p24);
+}
+
+.pay__text + .pay__text {
+  margin-top: var(--p8);     /*второй абзац ближе к первому*/
+}
+
+
+/*пробный урок*/
+.trial__list--grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(256 * var(--px))), 1fr));
+}

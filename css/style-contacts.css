@@ -1,0 +1,371 @@
+@font-face {
+  font-family: "JejuGothic";          /* основной текст */
+  src: url("../fonts/JejuGothic-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Mplus1p";             /* заголовки и подписи карточек */
+  src: url("../fonts/mplus-1p-bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+:root {
+  /* Цвета из макета */
+  --blue: #0015B0;
+  --orange: #FA6E06;
+  --gray-text: #5D5B5B;
+  --legal: #AEADAD;
+  --error: #D10000;
+
+  --px: clamp(0.8px, 0.052083vw, 1px);
+  --page-margin: clamp(24px, 14.58vw, 280px);
+  --gutter: max(var(--page-margin), calc((100% - 1360px) / 2));
+}
+
+body {
+  font-family: "JejuGothic", Arial, sans-serif;
+  font-size: calc(16 * var(--px));
+  line-height: normal;
+  color: #000000;
+}
+
+.container {
+  max-width: none;
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+h1,
+h2,
+.h1 {
+  margin-bottom: 0;
+  font-family: "Mplus1p", Arial, sans-serif;
+  font-size: calc(40 * var(--px));
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* подзаголовок */
+.lead-gray {
+  margin-top: calc(16 * var(--px));
+  color: var(--gray-text);
+  font-size: calc(24 * var(--px));
+  line-height: calc(26 * var(--px));
+}
+
+/*оранжевое, при наведении синее */
+.accent {
+  color: var(--orange);
+  transition: color 0.2s;
+}
+
+.accent:hover {
+  color: var(--blue);
+}
+
+.btn-orange {
+  --bs-btn-color: #000000;
+  --bs-btn-bg: var(--orange);
+  --bs-btn-border-width: 0;
+  --bs-btn-border-radius: 8px;
+  --bs-btn-padding-x: calc(16 * var(--px));
+  --bs-btn-padding-y: calc(16 * var(--px));
+  --bs-btn-font-size: calc(16 * var(--px));
+  --bs-btn-hover-color: #000000;
+  --bs-btn-hover-bg: #FFB07F;
+  --bs-btn-active-color: #000000;
+  --bs-btn-active-bg: #DE8442;
+  line-height: calc(16 * var(--px));
+}
+
+.navbar {
+  padding-top: calc(48 * var(--px));
+  padding-bottom: calc(40 * var(--px));
+}
+
+.navbar-brand {
+  gap: calc(24 * var(--px));
+  margin-right: calc(24 * var(--px));
+}
+
+.navbar-brand img {
+  width: calc(88 * var(--px));
+  height: auto;
+}
+
+.brand__text {
+  font-size: calc(20 * var(--px));
+  letter-spacing: 0.07em;
+}
+
+.navbar-collapse {
+  gap: calc(24 * var(--px));
+  min-width: 0;
+}
+
+.navbar-nav {
+  --bs-nav-link-color: #000000;
+  --bs-nav-link-hover-color: #000000;
+  --bs-navbar-active-color: #000000;
+  --bs-nav-link-padding-x: 0;
+  --bs-navbar-nav-link-padding-x: 0;      /* у navbar-expand свой боковой отступ ссылок — обнуляем */
+  --bs-nav-link-padding-y: 4px;
+  --bs-nav-link-font-size: calc(20 * var(--px));
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px calc(18 * var(--px));
+}
+
+.nav-link {
+  letter-spacing: 0.07em;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+  text-underline-offset: calc(4 * var(--px));
+}
+
+/* Кнопка Записаться в шапке */
+.navbar .btn-orange {
+  --bs-btn-font-size: calc(18 * var(--px));
+  line-height: calc(24 * var(--px));
+  letter-spacing: 0.07em;
+}
+
+.contacts {
+  padding-top: calc(16 * var(--px));
+}
+
+.contacts h1 {
+  line-height: 1.2;
+}
+
+/* Ряд из трёх карточек */
+.contacts__list {
+  --bs-gutter-x: min(calc(77 * var(--px)), 5vw);
+  --bs-gutter-y: calc(24 * var(--px));
+  max-width: calc(1206 * var(--px));
+  margin: calc(24 * var(--px)) auto 0;
+}
+
+.contact {
+  min-height: calc(83 * var(--px));
+  padding: calc(16 * var(--px)) calc(16 * var(--px)) calc(14 * var(--px));
+  border: calc(2 * var(--px)) solid var(--blue);
+  border-radius: calc(30 * var(--px));
+}
+
+.contact__title {
+  margin-bottom: calc(8 * var(--px));
+  font-family: "Mplus1p", Arial, sans-serif;
+  font-size: calc(16 * var(--px));
+  font-weight: 700;
+  line-height: calc(24 * var(--px));
+  letter-spacing: -0.03em;
+}
+
+.contact__value {
+  color: var(--gray-text);
+  line-height: calc(19 * var(--px));
+  letter-spacing: -0.03em;
+}
+
+.contact a {
+  color: var(--gray-text);
+  text-decoration: none;
+}
+
+.contact a:hover {
+  color: var(--blue);
+}
+
+.contact__social {
+  margin: calc(-3 * var(--px)) 0 0;
+}
+
+.contact__social img {
+  display: block;
+  width: calc(24 * var(--px));
+  height: auto;
+}
+
+/* Форма записи */
+.signup-section {
+  padding-top: calc(80 * var(--px));
+  padding-bottom: calc(40 * var(--px));
+}
+
+.signup-section h2 {
+  line-height: calc(51 * var(--px));
+}
+
+.signup {
+  margin-top: calc(56 * var(--px));
+  padding: calc(24 * var(--px));
+  border-radius: calc(20 * var(--px));
+  background-color: var(--blue);
+}
+
+.signup__row {
+  --bs-gutter-x: min(calc(80 * var(--px)), 5vw);
+  --bs-gutter-y: calc(16 * var(--px));
+  max-width: calc(1061 * var(--px));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.signup__btn {
+  min-width: calc(187 * var(--px));
+}
+
+/* Поле ввода */
+.signup__input {
+  height: calc(48 * var(--px));
+  padding-right: calc(16 * var(--px));
+  padding-left: calc(16 * var(--px));
+  border: calc(1 * var(--px)) solid rgba(93, 91, 91, 0.26);
+  border-radius: calc(8 * var(--px));
+  color: #000000;
+  font-size: max(14px, calc(16 * var(--px)));
+}
+
+.signup__input::placeholder {
+  color: #000000;
+  opacity: 1;
+}
+
+.signup__input:hover {
+  border-color: #5C5C5C;
+}
+
+.signup__input:not(:placeholder-shown) {   /* заполненное поле */
+  border-color: #DCE4F5;
+  background-color: #DCE4F5;
+}
+
+.signup__input:focus {
+  border-color: #5C5C5C;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 0 calc(1 * var(--px)) #5C5C5C;
+}
+
+/* Проверка формы. После нажатия на кнопку Bootstrap добавляет форме класс
+   .was-validated и сам делит поля на :valid и :invalid*/
+.signup.was-validated .signup__input:valid {
+  border-color: #DCE4F5;
+  background-color: #DCE4F5;
+  background-image: none;                    /* убираем зелёную галочку */
+  box-shadow: none;
+  padding-right: calc(16 * var(--px));
+}
+
+.signup.was-validated .signup__input:invalid {
+  border-color: var(--error);
+  background-color: #FFFFFF;
+  background-image: none;                    /* убираем красный значок */
+  box-shadow: 0 0 0 1px var(--error);
+  padding-right: calc(16 * var(--px));
+}
+
+.signup.was-validated .signup__input:invalid::placeholder {
+  color: transparent;
+}
+
+/* Текст ошибки под полем (absolute, чтобы форма не меняла высоту) */
+.signup .invalid-feedback {
+  left: calc(var(--bs-gutter-x) * 0.5);
+  color: #FFC2C2;
+  font-size: calc(10 * var(--px));
+  line-height: calc(11 * var(--px));
+  letter-spacing: -0.03em;
+}
+
+/* Согласие */
+.signup__consent {
+  margin-top: calc(24 * var(--px));
+  font-size: max(11px, calc(11.75 * var(--px)));
+  line-height: calc(16 * var(--px));
+  letter-spacing: -0.03em;
+}
+
+.signup__consent .form-check-input {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #9E9E9E;
+  border-radius: 4px;
+}
+
+footer.container {
+  padding-top: calc(40 * var(--px));
+  padding-bottom: calc(40 * var(--px));
+}
+
+footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: calc(4 * var(--px));
+}
+
+.footer__brand {
+  font-size: calc(20 * var(--px));
+  letter-spacing: 0.07em;
+}
+
+footer .nav {
+  --bs-nav-link-color: #000000;
+  --bs-nav-link-hover-color: #000000;
+  --bs-nav-link-padding-x: 0;
+  --bs-nav-link-padding-y: 4px;
+  --bs-nav-link-font-size: calc(20 * var(--px));
+  gap: 4px calc(18 * var(--px));
+}
+
+footer .nav-link {
+  letter-spacing: 0.07em;
+}
+
+.footer__mail {
+  gap: calc(16 * var(--px));
+  font-size: calc(20 * var(--px));
+}
+
+.footer__mail img {
+  width: calc(28 * var(--px));
+  height: auto;
+}
+
+.footer__line {
+  margin-top: calc(8 * var(--px));
+  margin-bottom: calc(32 * var(--px));
+}
+
+.legal,
+.legal a {
+  color: var(--legal);
+  line-height: 1.06;
+}
+
+.thanks {
+  border-radius: calc(24 * var(--px));
+}
+
+/* заголовок окна «Спасибо»: на телефоне уменьшается, чтобы не вылезал за окно */
+.thanks h2 {
+  font-size: max(22px, min(calc(40 * var(--px)), 7vw));
+  line-height: 1.2;
+}
+
+.thanks .modal-body > div {
+  min-width: 0;
+}
+
+.thanks .modal-body {
+  color: var(--gray-text);
+  font-size: calc(20 * var(--px));
+  line-height: 1.2;
+}

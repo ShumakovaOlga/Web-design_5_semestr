@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кирилл Голенков — репетитор по математике | Подготовка к ОГЭ</title>
+  <meta name="description" content="Подготовка к ОГЭ по математике для 8–9 классов.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  
+  <section class="modal" id="thanks" aria-labelledby="thanks-title">
+    <h2 class="visually-hidden">Заявка отправлена</h2>
+
+    <a class="modal__overlay" href="#close" aria-label="Закрыть окно"></a>
+
+    <section class="modal__window">
+      <h3 class="visually-hidden">Сообщение</h3>
+      <section class="modal__content">
+        <h2 class="modal__title" id="thanks-title">Спасибо!<br>Позвоним через&nbsp;5&nbsp;минут</h2>
+        <p class="modal__text">
+          С&nbsp;8:00 до&nbsp;21:00 по&nbsp;мск.<br>
+          Подберем время для&nbsp;пробного занятия.<br>
+          Если не&nbsp;дозвонимся, то&nbsp;напишем по&nbsp;указанному номеру телефона
+        </p>
+      </section>
+      <a class="modal__close" href="#close" aria-label="Закрыть">
+        <img src="images/close.svg" alt="" width="32" height="32">
+      </a>
+    </section>
+  </section>
+
+
+
+  <header class="header">
+    <a class="logo" href="index.html">
+      <img class="logo__img" src="images/logo.svg" alt="Логотип" width="88" height="81">
+      <span class="logo__text">Кирилл Голенков<br>Репетитор по&nbsp;математике</span>
+    </a>
+
+    <nav class="header__nav" aria-label="Основная навигация">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Главная</a></li>
+        <li><a class="nav__link" href="parents.html">Родителю</a></li>
+        <li><a class="nav__link" href="students.html">Ученику</a></li>
+        <li><a class="nav__link" href="reviews.html">Отзывы</a></li>
+        <li><a class="nav__link" href="prices.html">Тарифы</a></li>
+        <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <a class="button button--header" href="#signup-bottom">Записаться</a>
+  </header>
+
+  <main>
+    <h1 class="visually-hidden">Кирилл Голенков — репетитор по математике, подготовка к ОГЭ</h1>
+
+    <section class="hero">
+      <h2 class="visually-hidden">Запись на пробный урок</h2>
+      <section class="hero__content">
+        <h3 class="hero__title">Подготовка к&nbsp;ОГЭ по&nbsp;математике для&nbsp;8-9&nbsp;классов</h3>
+        <p class="hero__subtitle">Повторим все&nbsp;темы, разберем ошибки и&nbsp;нарешаем пробники перед экзаменом</p>
+
+      
+        <form class="signup" id="signup" action="#thanks" method="get">
+          <label class="field">
+            <input class="field__input" type="text" name="name" placeholder="Имя"
+                   aria-label="Имя" autocomplete="given-name" required>
+            <span class="field__error">Введите имя</span>
+          </label>
+          <label class="field">
+            <input class="field__input" type="tel" name="phone" placeholder="Телефон"
+                   aria-label="Телефон" autocomplete="tel" required pattern="[0-9+\(\)\s\-]{10,}">
+            <span class="field__error">Введите номер</span>
+          </label>
+          <label class="field">
+            <input class="field__input" type="text" name="grade" placeholder="Класс"
+                   aria-label="Класс" inputmode="numeric" required pattern="[0-9]{1,2}">
+            <span class="field__error">Введите класс цифрой</span>
+          </label>
+          <button class="button button--form" type="submit">Запись на&nbsp;пробное</button>
+
+          <p class="consent">
+            Оставляя заявку, вы&nbsp;даете согласие на&nbsp;обработку
+            <a class="consent__link" href="#">персональных данных</a>
+          </p>
+          <label class="consent consent--check">
+            <a class="consent__link" href="#">Согласен</a>
+            на&nbsp;получение маркетинговых рассылок
+            <input class="consent__checkbox" type="checkbox" name="marketing">
+          </label>
+        </form>
+      </section>
+
+      <figure class="hero__media">
+        <img class="hero__img" src="images/child_photo.svg" alt="Школьники с учебником математики"
+             width="555" height="452">
+      </figure>
+    </section>
+
+   
+    <ul class="stats" aria-label="Результаты занятий">  <!-- цифры-->
+      <li class="stat">
+        <p class="stat__value">94<span class="stat__percent">%</span></p>
+        <p class="stat__text">родителей и&nbsp;учеников оценивают уроки на&nbsp;5 из&nbsp;5</p>
+      </li>
+      <li class="stat">
+        <p class="stat__value"><span class="stat__tight">4,5</span> из&nbsp;5</p>
+        <p class="stat__text">средний балл учеников после занятий с&nbsp;Кириллом</p>
+      </li>
+      <li class="stat">
+        <p class="stat__value">525</p>
+        <p class="stat__text">довольных результатами учеников и&nbsp;их родителей</p>
+      </li>
+    </ul>
+
+    <!--карточки-->
+    <section class="goal">
+      <h2 class="title title--center">Моя&nbsp;цель&nbsp;— <span class="accent">максимальный</span> результат вашего ребенка</h2>
+      <p class="lead lead--center">Решаем реальные проблемы, с&nbsp;которыми сталкиваются родители</p>
+
+      <ul class="goal__list">
+        <li class="problem">
+          <p class="problem__tag">Контроль посещаемости</p>
+          <h3 class="problem__title">Ребёнок не&nbsp;посещает<br>занятия?</h3>
+          <p class="problem__text">Во&nbsp;время подготовки к&nbsp;экзамену, я&nbsp;выступаю<br>не&nbsp;просто преподавателем, а&nbsp;помощником. Слежу<br>за&nbsp;посещаемостью и&nbsp;успеваемостью каждого ученика.</p>
+        </li>
+        <li class="problem">
+          <p class="problem__tag">Внимание на&nbsp;уроке</p>
+          <h3 class="problem__title">Ребёнок постоянно<br>отвлекается?</h3>
+          <p class="problem__text">На&nbsp;уроке я&nbsp;постоянно слежу за&nbsp;поведением ученика,<br>его&nbsp;активностью. Ребенок не&nbsp;понимает&nbsp;—<br>я&nbsp;это замечу, уделю внимание, разберем все&nbsp;еще&nbsp;раз.</p>
+        </li>
+        <li class="problem">
+          <p class="problem__tag">Работа над&nbsp;проблемами</p>
+          <h3 class="problem__title">Ребёнок не&nbsp;понимает<br>конкретные темы?</h3>
+          <p class="problem__text">Программа обучения постоянно редактируется мной<br>и&nbsp;методистами так, чтобы все&nbsp;темы, которые есть<br>на&nbsp;экзаменах, отложились в&nbsp;голове ученика.</p>
+        </li>
+        <li class="problem">
+          <p class="problem__tag">Прогресс виден родителю</p>
+          <h3 class="problem__title">Не&nbsp;знаете, как&nbsp;идет<br>подготовка ребенка?</h3>
+          <p class="problem__text">Каждый месяц родители получают письменный<br>отчет, в&nbsp;котором можно наблюдать весь процесс<br>обучения ученика и&nbsp;его прогресс.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- о преподавтеле -->
+    <section class="teacher">
+      <h2 class="visually-hidden">О преподавателе</h2>
+      <section class="teacher__content">
+        <h2 class="teacher__title">Помог 500+ ученикам сдать ОГЭ&nbsp;на&nbsp;нужный результат</h2>
+        <p class="teacher__name">Кирилл Голенков&nbsp;— репетитор по&nbsp;математике</p>
+        <ul class="teacher__list">
+          <li>✓ Более 4&nbsp;лет практики и&nbsp;900+ часов уроков&nbsp;— отточенная программа и&nbsp;четкая структура каждого занятия.</li>
+          <li>✓ Настоящая любовь к&nbsp;математике&nbsp;— в&nbsp;11&nbsp;классе поехал на&nbsp;олимпиаду в&nbsp;Москву на&nbsp;последние деньги, умею зажигать интерес к&nbsp;предмету.</li>
+          <li>✓ Работа с&nbsp;экспертами ОГЭ&nbsp;— знаю все&nbsp;тонкости решений, подводные камни, правильное оформление 2-й&nbsp;части.</li>
+        </ul>
+        <p class="teacher__buttons">
+          <a class="button" href="#signup-bottom">Запись на&nbsp;пробное</a>
+          <a class="button" href="reviews.html">Отзывы</a>
+        </p>
+      </section>
+
+      <figure class="teacher__photo">
+        <img src="images/repet_photo.svg" alt="Фото репетитора" width="555" height="525">
+      </figure>
+    </section>
+
+    <!-- вопросы-->
+    <section class="faq">
+      <h2 class="title">Ответы на&nbsp;часто задаваемые вопросы</h2>
+      <p class="lead">Честные ответы на&nbsp;то, что&nbsp;чаще всего слышу перед стартом от&nbsp;родителей и&nbsp;учеников</p>
+
+      <section class="faq__list">
+        <h3 class="visually-hidden">Список вопросов</h3>
+        <details class="faq__item">
+          <summary class="faq__question">Какие преимущества онлайн-подготовки к&nbsp;ОГЭ?</summary>
+          <p class="faq__answer">Главный плюс онлайн-обучения для&nbsp;подготовки к&nbsp;экзаменам&nbsp;— это&nbsp;экономия времени. Занятия сохраняются в&nbsp;записи на&nbsp;платформе, а&nbsp;для&nbsp;занятий не&nbsp;нужно никуда ехать. Достаточно даже телефона! Это&nbsp;позволяет ученикам разных классов учиться не&nbsp;выходя из&nbsp;дома.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Как&nbsp;устроено обучение на&nbsp;платформе?</summary>
+          <p class="faq__answer">Занятия проходят в&nbsp;формате живых онлайн-уроков в&nbsp;Zoom. На&nbsp;экране ученик видит преподавателя, презентацию, интерактивные материалы и&nbsp;разборы задач. Задавать вопросы и&nbsp;общаться с&nbsp;преподавателем можно прямо во&nbsp;время урока, а&nbsp;для&nbsp;постоянной связи с&nbsp;ребятами и&nbsp;родителями мы&nbsp;используем удобные мессенджеры. Все&nbsp;видеоуроки, конспекты и&nbsp;домашние задания собраны в&nbsp;одном месте&nbsp;— в&nbsp;личном кабинете на&nbsp;надежной российской платформе Skillspace.</p>
+          <p class="faq__answer">Для&nbsp;обучения подойдет почти любое устройство&nbsp;— компьютер, ноутбук, планшет или&nbsp;смартфон. Главное&nbsp;— стабильный интернет для&nbsp;комфортного просмотра трансляций. Заниматься можно через любой современный браузер, дополнительно скачивать ничего не&nbsp;требуется.</p>
+          <p class="faq__answer">Все&nbsp;пройденные уроки сохраняются в&nbsp;записи. Они&nbsp;вместе со&nbsp;всеми учебными материалами остаются доступны в&nbsp;личном кабинете на&nbsp;платформе Skillspace до&nbsp;конца учебного года, чтобы ученик мог&nbsp;в&nbsp;любой момент повторить сложную тему или&nbsp;освежить знания.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Какие есть формы оплаты?</summary>
+          <p class="faq__answer">Обучение можно оплатить следующими способами: банковской картой, в&nbsp;рассрочку, материнским капиталом.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Как&nbsp;учиться выгодно?</summary>
+          <p class="faq__answer">При&nbsp;оплате занятий вы&nbsp;сможете:</p>
+
+          <ol class="faq__answer faq__answer--list">
+            <li>оформить налоговый вычет и&nbsp;вернуть до&nbsp;13% от&nbsp;стоимости обучения</li>
+            <li>оплатить до&nbsp;100% стоимости обучения материнским капиталом</li>
+          </ol>
+
+          <p class="faq__answer">Благодаря гибкой системе оплаты, цена на&nbsp;подготовку к&nbsp;ОГЭ остаётся одной из&nbsp;самых выгодных. </p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Как&nbsp;устроены домашние задания?</summary>
+          <p class="faq__answer">Задачи на&nbsp;курсе могут быть двух типов: задания с&nbsp;автоматической проверкой и&nbsp;письменные задания с&nbsp;проверкой.</p>
+          <p class="faq__answer">Домашние задания позволяют полноценно подготовиться к&nbsp;экзамену и&nbsp;содержат задачи различного уровня сложности: как&nbsp;из&nbsp;первой, так&nbsp;и&nbsp;из&nbsp;второй части экзамена.</p>
+          <p class="faq__answer">В&nbsp;домашние задания включены задания второй части экзамена, решение которых проверяет эксперт по&nbsp;критериям ФИПИ, даёт подробный комментарий и&nbsp;рекомендации по&nbsp;решению, что&nbsp;позволяет сформировать навык правильного оформления решения.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Кто&nbsp;проверяет домашнее задание?</summary>
+          <p class="faq__answer">Письменные задания второй части экзамена проверяет эксперт ОГЭ. Такие задания необходимо оформить по&nbsp;всем правилам экзамена и&nbsp;отправить ответ на&nbsp;задачу на&nbsp;сайте&nbsp;— в&nbsp;течение нескольких дней эксперт проверит работу. Он&nbsp;даст подробный комментарий по&nbsp;вашему решению и&nbsp;рекомендации по&nbsp;оформлению работы, оценит работу в&nbsp;строгом соответствии с&nbsp;критериями ОГЭ&nbsp;и&nbsp;выставит балл.</p>
+          <p class="faq__answer">Задания с&nbsp;автоматической проверкой имеют подсказки и&nbsp;развёрнутые решения. Они&nbsp;проверяются мгновенно на&nbsp;сайте. Вопросы по&nbsp;домашним заданиям можно и&nbsp;нужно задавать вашему куратору&nbsp;— он&nbsp;поможет разобраться.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Как&nbsp;я&nbsp;могу узнать об&nbsp;успеваемости (прогрессе) на&nbsp;курсе?</summary>
+          <p class="faq__answer">Отслеживать свои результаты вы&nbsp;можете в&nbsp;удобном личном кабинете на&nbsp;платформе Skillspace.</p>
+          <p class="faq__answer">Здесь вы&nbsp;всегда видите процент выполненных домашних заданий, количество пройденных уроков, а&nbsp;также результаты всех проверенных письменных работ, тестов и&nbsp;пробных экзаменов ОГЭ&nbsp;с&nbsp;полученными баллами. Вы&nbsp;сразу сможете понять, какие темы уже&nbsp;освоены отлично, а&nbsp;какие требуют дополнительной отработки.</p>
+          <p class="faq__answer">Вся&nbsp;статистика формируется автоматически по&nbsp;мере выполнения заданий. Это&nbsp;помогает ученику и&nbsp;родителям в&nbsp;любой момент объективно оценить прогресс и&nbsp;видеть, насколько уверенно идет подготовка к&nbsp;ОГЭ.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Что&nbsp;будет на&nbsp;пробном занятии?</summary>
+          <p class="faq__answer">На&nbsp;пробном занятии ученик познакомится с&nbsp;Кириллом, оценит его&nbsp;подход к&nbsp;обучению и&nbsp;сразу получит первую пользу для&nbsp;подготовки к&nbsp;экзаменам. Сначала они&nbsp;обсудят текущие цели ученика, формат работы и&nbsp;ключевые требования к&nbsp;занятиям. Затем перейдут к&nbsp;практике: вместе разберут несколько реальных заданий экзаменационного формата, и&nbsp;Кирилл поделится эффективными лайфхаками для&nbsp;их быстрого решения.</p>
+          <p class="faq__answer">В&nbsp;конце урока они&nbsp;обсудят впечатления, ответят на&nbsp;все возникшие вопросы и&nbsp;составят пошаговый персональный план подготовки для&nbsp;достижения желаемого результата.</p>
+        </details>
+      </section>
+    </section>
+
+
+    <section class="trial">     <!-- запись карточки -->
+      <h2 class="title title--center">Запишитесь на&nbsp;<span class="accent">бесплатный</span> пробный урок</h2>
+      <p class="lead lead--center">Это&nbsp;не&nbsp;презентация курса и&nbsp;не&nbsp;запись с&nbsp;экрана. Это&nbsp;настоящий живой урок.</p>
+
+      <ul class="trial__list">
+        <li class="step">
+          <h3 class="step__title">Диагностика<br>за&nbsp;15&nbsp;минут</h3>
+          <p class="step__text">Быстро оценю текущий<br>уровень&nbsp;— без&nbsp;стресса и&nbsp;оценок.<br>Только чтобы понять, с&nbsp;чего<br>начать подготовку.</p>
+        </li>
+        <li class="step">
+          <h3 class="step__title">Это&nbsp;живой урок,<br>не&nbsp;запись</h3>
+          <p class="step__text">Это&nbsp;занятие с&nbsp;настоящим<br>преподавателем в&nbsp;прямом<br>эфире. Можно задавать вопросы,<br>останавливать, уточнять.</p>
+        </li>
+        <li class="step">
+          <h3 class="step__title">Разбор реальных<br>заданий ОГЭ</h3>
+          <p class="step__text">Разберем реальные номера ОГЭ.<br>Ученик уйдет<br>с&nbsp;конкретными знаниями,<br>лайфхаками для&nbsp;решения.</p>
+        </li>
+        <li class="step">
+          <h3 class="step__title">Обратная связь,<br>план подготовки</h3>
+          <p class="step__text">В&nbsp;конце&nbsp;— честный разбор<br>пробелов и&nbsp;понятный план<br>подготовки (что&nbsp;учить,<br>сколько времени).</p>
+        </li>
+      </ul>
+
+
+      <!-- модельное -->
+      <section class="modal" id="thanks-bottom" aria-labelledby="thanks-bottom-title">
+        <h2 class="visually-hidden">Заявка отправлена</h2>
+        <a class="modal__overlay" href="#close" aria-label="Закрыть окно"></a>
+
+        <section class="modal__window">
+          <h3 class="visually-hidden">Сообщение</h3>
+          <section class="modal__content">
+            <h2 class="modal__title" id="thanks-bottom-title">Спасибо!<br>Позвоним через&nbsp;5&nbsp;минут</h2>
+            <p class="modal__text">
+              С&nbsp;8:00 до&nbsp;21:00 по&nbsp;мск.<br>
+              Подберем время для&nbsp;пробного занятия.<br>
+              Если не&nbsp;дозвонимся, то&nbsp;напишем по&nbsp;указанному номеру телефона
+            </p>
+          </section>
+          <a class="modal__close" href="#close" aria-label="Закрыть">
+            <img src="images/close.svg" alt="" width="32" height="32">
+          </a>
+        </section>
+      </section>
+
+      <!-- форма записи низ  -->
+      <form class="signup signup--band" id="signup-bottom" action="#thanks-bottom" method="get">
+        <label class="field">
+          <input class="field__input" type="text" name="name" placeholder="Имя"
+                 aria-label="Имя" autocomplete="given-name" required>
+          <span class="field__error">Введите имя</span>
+        </label>
+
+        <label class="field">
+          <input class="field__input" type="tel" name="phone" placeholder="Телефон"
+                 aria-label="Телефон" autocomplete="tel" required pattern="[0-9+\(\)\s\-]{10,}">
+          <span class="field__error">Введите номер</span>
+        </label>
+
+        <label class="field">
+          <input class="field__input" type="text" name="grade" placeholder="Класс"
+                 aria-label="Класс" inputmode="numeric" required pattern="[0-9]{1,2}">
+          <span class="field__error">Введите класс цифрой</span>
+        </label>
+
+        <button class="button button--form" type="submit">Запись на&nbsp;пробное</button>
+
+        <p class="consent consent--band">
+          Оставляя заявку, вы&nbsp;даете согласие на&nbsp;обработку
+          <a class="consent__link" href="#">персональных данных.</a>
+          <a class="consent__link" href="#">Согласен</a>
+          на&nbsp;получение маркетинговых рассылок
+          <input class="consent__checkbox" type="checkbox" name="marketing" aria-label="Согласен на получение маркетинговых рассылок">
+        </p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a class="footer__brand" href="#top">Кирилл Голенков<br>Репетитор по&nbsp;математике</a>
+
+    <nav class="footer__nav" aria-label="Навигация в подвале">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Главная</a></li>
+        <li><a class="nav__link" href="parents.html">Родителю</a></li>
+        <li><a class="nav__link" href="students.html">Ученику</a></li>
+        <li><a class="nav__link" href="reviews.html">Отзывы</a></li>
+        <li><a class="nav__link" href="prices.html">Тарифы</a></li>
+        <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <a class="footer__mail" href="mailto:repet_mat@gmail.com">
+      <img src="images/email.svg" alt="" width="28" height="24">
+      repet_mat@gmail.com
+    </a>
+
+    <hr class="footer__line">
+
+    <p class="legal__requisites">
+      Индивидуальный предприниматель: Голенков Кирилл Алексеевич<br>
+      ИНН: 00000000000, ОГРНИП: 000000000000000, Расчетный счет: 00000000000000000<br>
+      Банк: Название банка, г. Санкт-Петербург,<br>
+      БИК: 000000000, Корреспондентский счет: 000000000000000
+    </p>
+    <ul class="legal__links">
+      <li><a href="#">Лицензия на&nbsp;осуществление образовательной деятельности</a></li>
+      <li><a href="#">Политика в&nbsp;отношении обработки персональных данных</a></li>
+      <li><a href="#">Согласие на&nbsp;обработку персональных данных</a></li>
+      <li><a href="#">Согласие на&nbsp;рассылку электронных сообщений</a></li>
+      <li><a href="#">Оферта</a></li>
+      <li><a href="#">Министерство науки и&nbsp;высшего образования Российской Федерации</a></li>
+      <li><a href="#">Министерство просвещения Российской Федерации</a></li>
+    </ul>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
